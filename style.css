@@ -1,0 +1,276 @@
+/* Arthur Viguier - Profile Stylesheet */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:          #f3efe8;
+  --surface:     #fbf9f6;
+  --border:      rgba(39, 46, 56, 0.10);
+  --accent:      #53586a;
+  --accent-2:    #2b2f3a;
+  --accent-dim:  rgba(83, 88, 106, 0.10);
+  --text:        #252a33;
+  --muted:       #6b7280;
+  --chip-bg:     #eef1f5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(83, 88, 106, 0.07), transparent 30%),
+    linear-gradient(180deg, #f6f3ee 0%, #f1ede6 100%);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  min-height: 100vh;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.img-circle {
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 8px var(--accent-dim), 0 14px 32px rgba(43, 47, 58, 0.18);
+}
+
+.btn-link {
+  display: inline-block;
+  padding: 10px 26px;
+  background: var(--accent);
+  color: #fff;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: 'Syne', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  transition: transform 0.25s, box-shadow 0.25s, opacity 0.25s;
+}
+
+.btn-link:hover {
+  opacity: 0.92;
+  transform: translateY(-1px);
+  box-shadow: 0 12px 24px rgba(43, 47, 58, 0.15);
+}
+
+.container {
+  width: min(760px, calc(100% - 32px));
+  margin: 56px auto;
+}
+
+.card-white {
+  background: rgba(251, 249, 246, 0.92);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 38px 40px;
+  margin-bottom: 16px;
+  box-shadow: 0 10px 30px rgba(43, 47, 58, 0.08);
+}
+
+.intro-card {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.intro-card img {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.intro-card h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--accent-2);
+  margin-bottom: 4px;
+}
+
+.intro-card .tagline {
+  font-size: 0.8rem;
+  color: var(--accent);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.intro-card p {
+  color: #5e6675;
+  font-size: 0.98rem;
+  max-width: 580px;
+  margin: 0 auto 24px;
+}
+
+.section-label {
+  font-family: 'Syne', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent-2);
+  margin-bottom: 2px;
+}
+
+p {
+  color: #5e6675;
+  font-size: 0.94rem;
+}
+
+.stats-row {
+  display: flex;
+}
+
+.stat {
+  flex: 1;
+  text-align: center;
+  padding: 18px 8px;
+  border-right: 1px solid var(--border);
+}
+
+.stat:last-child {
+  border-right: none;
+}
+
+.stat-number {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--accent-2);
+  display: block;
+}
+
+.stat-label {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.exp-row {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.exp-row:last-child {
+  margin-bottom: 0;
+}
+
+.exp-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-top: 8px;
+  box-shadow: 0 0 0 6px rgba(83, 88, 106, 0.10);
+}
+
+.exp-meta, .timeline-year {
+  font-size: 0.8rem;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.exp-company {
+  color: var(--muted);
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+}
+
+.exp-list, .detail-list {
+  padding-left: 18px;
+}
+
+.exp-list li, .detail-list li {
+  margin-bottom: 6px;
+  color: #4f5868;
+  font-size: 0.93rem;
+}
+
+.timeline-item {
+  margin-bottom: 18px;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chip {
+  background: var(--chip-bg);
+  border: 1px solid rgba(83, 88, 106, 0.08);
+  color: var(--accent-2);
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-size: 0.88rem;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: min(100% - 20px, 760px);
+    margin: 20px auto;
+  }
+
+  .card-white {
+    padding: 28px 22px;
+    border-radius: 18px;
+  }
+
+  .stats-row,
+  .two-col {
+    display: block;
+  }
+
+  .stat {
+    border-right: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .stat:last-child {
+    border-bottom: none;
+  }
+}
